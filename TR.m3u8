@@ -272,6 +272,8 @@ https://kool.ws/vavoo-iptv/play/300113394ceebba66c8ad
 https://kool.ws/vavoo-iptv/play/38404756531618c87fcc66
 #EXTINF:-1 tvg-name="BEIN SPORTS 1 (720PFEED)" tvg-logo="https://logo.huhu.to/logo?c=2233066433.png" group-title="🇹🇷 Spor",BEIN SPORTS 1 (720PFEED)
 https://kool.ws/vavoo-iptv/play/22330664333ebb4acbb6ab
+#EXTINF:-1 tvg-name="BEIN SPORTS 1 +" tvg-logo="https://logo.huhu.to/logo?c=2576216897.png" group-title="🇹🇷 Spor",BEIN SPORTS 1 +
+https://kool.ws/vavoo-iptv/play/2576216897d1c2b14af4e9
 #EXTINF:-1 tvg-name="BEIN SPORTS 1 50 FPS" tvg-logo="https://logo.huhu.to/logo?c=1352421053.png" group-title="🇹🇷 Spor",BEIN SPORTS 1 50 FPS
 https://kool.ws/vavoo-iptv/play/13524210538e192d878d20
 #EXTINF:-1 tvg-name="BEIN SPORTS 1 FEED" group-title="🇹🇷 Spor",BEIN SPORTS 1 FEED
@@ -352,6 +354,8 @@ https://kool.ws/vavoo-iptv/play/4071474743dbe8a60b9395
 https://kool.ws/vavoo-iptv/play/22528142332d275721233
 #EXTINF:-1 tvg-name="BEIN SPORTS MAX 2" tvg-logo="https://logo.huhu.to/logo?c=258968235.png" group-title="🇹🇷 Spor",BEIN SPORTS MAX 2
 https://kool.ws/vavoo-iptv/play/25896823596a84e43dd09
+#EXTINF:-1 tvg-name="BEIN SPORTS MAX 2" group-title="🇹🇷 Spor",BEIN SPORTS MAX 2
+https://kool.ws/vavoo-iptv/play/4017295127660d677c32f9
 #EXTINF:-1 tvg-name="BEIN SPORTS MAX 2 FHD" tvg-logo="https://logo.huhu.to/logo?c=3407936242.png" group-title="🇹🇷 Spor",BEIN SPORTS MAX 2 FHD
 https://kool.ws/vavoo-iptv/play/3407936242f95c33ae8820
 #EXTINF:-1 tvg-name="BEIN SPORTS MAX 2 HD" tvg-logo="https://logo.huhu.to/logo?c=2212659820.png" group-title="🇹🇷 Spor",BEIN SPORTS MAX 2 HD
@@ -450,6 +454,8 @@ https://kool.ws/vavoo-iptv/play/1024063139dc7d45279db4
 https://kool.ws/vavoo-iptv/play/3269372326de5ff1a4d9d7
 #EXTINF:-1 tvg-name="S SPORT+4 MAC SAATI" tvg-logo="https://logo.huhu.to/logo?c=1507829436.png" group-title="🇹🇷 Spor",S SPORT+4 MAC SAATI
 https://kool.ws/vavoo-iptv/play/1507829436cb5aa4fb5b34
+#EXTINF:-1 tvg-name="S SPORT+5 MAC SAATI" tvg-logo="https://logo.huhu.to/logo?c=3760487764.png" group-title="🇹🇷 Spor",S SPORT+5 MAC SAATI
+https://kool.ws/vavoo-iptv/play/376048776421ffc14b9074
 #EXTINF:-1 tvg-name="S SPORT+6 MAC SAATI" group-title="🇹🇷 Spor",S SPORT+6 MAC SAATI
 https://kool.ws/vavoo-iptv/play/4049147693f239038935b9
 #EXTINF:-1 tvg-name="S SPORT+7 MAC SAATI" group-title="🇹🇷 Spor",S SPORT+7 MAC SAATI
@@ -490,8 +496,12 @@ https://kool.ws/vavoo-iptv/play/26439990320f2e0b009aff
 https://kool.ws/vavoo-iptv/play/3962972352ea44b8b75128
 #EXTINF:-1 tvg-name="SMART SPOR 1" group-title="🇹🇷 Spor",SMART SPOR 1
 https://kool.ws/vavoo-iptv/play/4137962062d812f45c58bd
+#EXTINF:-1 tvg-name="SMART SPOR 1" group-title="🇹🇷 Spor",SMART SPOR 1
+https://kool.ws/vavoo-iptv/play/4137962062d812f45c58bd
 #EXTINF:-1 tvg-name="SPOR SMART" tvg-logo="https://logo.huhu.to/logo?c=1771511397.png" group-title="🇹🇷 Spor",SPOR SMART
 https://kool.ws/vavoo-iptv/play/1771511397d05184d3e443
+#EXTINF:-1 tvg-name="SPOR SMART 1" group-title="🇹🇷 Spor",SPOR SMART 1
+https://kool.ws/vavoo-iptv/play/3278735965dfe5a38d92ee
 #EXTINF:-1 tvg-name="SPOR SMART 2" tvg-logo="https://logo.huhu.to/logo?c=907165095.png" group-title="🇹🇷 Spor",SPOR SMART 2
 https://kool.ws/vavoo-iptv/play/90716509593fd6426951b
 #EXTINF:-1 tvg-name="SPOR SMART 2" group-title="🇹🇷 Spor",SPOR SMART 2
@@ -562,6 +572,8 @@ https://kool.ws/vavoo-iptv/play/2046583925cdbd476d8733
 https://kool.ws/vavoo-iptv/play/37466838109fc1c67c228d
 #EXTINF:-1 tvg-name="TIVIBU SPOR 2" group-title="🇹🇷 Spor",TIVIBU SPOR 2
 https://kool.ws/vavoo-iptv/play/4782547993a1194125c51
+#EXTINF:-1 tvg-name="TIVIBU SPOR 2 HD" group-title="🇹🇷 Spor",TIVIBU SPOR 2 HD
+https://kool.ws/vavoo-iptv/play/415153448631eabe6978ed
 #EXTINF:-1 tvg-name="TIVIBU SPOR 3" tvg-logo="https://logo.huhu.to/logo?c=3794924050.png" group-title="🇹🇷 Spor",TIVIBU SPOR 3
 https://kool.ws/vavoo-iptv/play/37949240505288959ad99c
 #EXTINF:-1 tvg-name="TIVIBU SPOR 3" group-title="🇹🇷 Spor",TIVIBU SPOR 3
@@ -592,8 +604,6 @@ https://kool.ws/vavoo-iptv/play/261662401043fc1ad1ed6f
 https://kool.ws/vavoo-iptv/play/36535158588fee46401238
 #EXTINF:-1 tvg-name="TJK TV" tvg-logo="https://logo.huhu.to/logo?c=3887658051.png" group-title="🇹🇷 Spor",TJK TV
 https://kool.ws/vavoo-iptv/play/3887658051a11c1211af1b
-#EXTINF:-1 tvg-name="TJK TV" group-title="🇹🇷 Spor",TJK TV
-https://kool.ws/vavoo-iptv/play/232288806494db721ebbd5
 #EXTINF:-1 tvg-name="TJK TV HD" tvg-logo="https://logo.huhu.to/logo?c=3146429334.png" group-title="🇹🇷 Spor",TJK TV HD
 https://kool.ws/vavoo-iptv/play/314642933454afb0ab4f31
 #EXTINF:-1 tvg-name="TRT SPOR" tvg-logo="https://logo.huhu.to/logo?c=2114335424.png" group-title="🇹🇷 Spor",TRT SPOR
@@ -656,8 +666,6 @@ https://kool.ws/vavoo-iptv/play/26173183867663c6c36018
 https://kool.ws/vavoo-iptv/play/650851542129b8a3280b6
 #EXTINF:-1 tvg-name="BEIN MOVIES FAMILY" tvg-logo="https://logo.huhu.to/logo?c=2485199152.png" group-title="🇹🇷 Sinema & Dizi",BEIN MOVIES FAMILY
 https://kool.ws/vavoo-iptv/play/2485199152f30b65834b87
-#EXTINF:-1 tvg-name="BEIN MOVIES FAMILY" group-title="🇹🇷 Sinema & Dizi",BEIN MOVIES FAMILY
-https://kool.ws/vavoo-iptv/play/1322228068fac90faea203
 #EXTINF:-1 tvg-name="BEIN MOVIES PREMIERE" tvg-logo="https://logo.huhu.to/logo?c=942987224.png" group-title="🇹🇷 Sinema & Dizi",BEIN MOVIES PREMIERE
 https://kool.ws/vavoo-iptv/play/94298722454d1a7fefabb
 #EXTINF:-1 tvg-name="BEIN MOVIES PREMIERE" group-title="🇹🇷 Sinema & Dizi",BEIN MOVIES PREMIERE
@@ -674,8 +682,6 @@ https://kool.ws/vavoo-iptv/play/19637487849304979bfdcb
 https://kool.ws/vavoo-iptv/play/33905759489e0915a21ca8
 #EXTINF:-1 tvg-name="BEIN MOVIES TURK" group-title="🇹🇷 Sinema & Dizi",BEIN MOVIES TURK
 https://kool.ws/vavoo-iptv/play/1835579025e6a7c2daa604
-#EXTINF:-1 tvg-name="BEIN SERIES DRAMA" tvg-logo="https://logo.huhu.to/logo?c=3413672103.png" group-title="🇹🇷 Sinema & Dizi",BEIN SERIES DRAMA
-https://kool.ws/vavoo-iptv/play/341367210335f81e9e7146
 #EXTINF:-1 tvg-name="BEIN SERIES DRAMA" group-title="🇹🇷 Sinema & Dizi",BEIN SERIES DRAMA
 https://kool.ws/vavoo-iptv/play/727975195a22d80d147d6
 #EXTINF:-1 tvg-name="CINEMAXIMUM 1 ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM 1 ʜᴅ
@@ -704,8 +710,6 @@ https://kool.ws/vavoo-iptv/play/3859462252ea6d6f628cb8
 https://kool.ws/vavoo-iptv/play/91605144805b7b219a70
 #EXTINF:-1 tvg-name="CINEMAXIMUM BOLLYWOOD ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM BOLLYWOOD ʜᴅ
 https://kool.ws/vavoo-iptv/play/2495744105c9bc8f5e5bb3
-#EXTINF:-1 tvg-name="CINEMAXIMUM DRAM ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM DRAM ʜᴅ
-https://kool.ws/vavoo-iptv/play/2936937751d25a91be7201
 #EXTINF:-1 tvg-name="CINEMAXIMUM FANTASTIK ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM FANTASTIK ʜᴅ
 https://kool.ws/vavoo-iptv/play/2562962072b8e17555c6cd
 #EXTINF:-1 tvg-name="CINEMAXIMUM GIZEM ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM GIZEM ʜᴅ
@@ -714,8 +718,6 @@ https://kool.ws/vavoo-iptv/play/2704289481e5f1636bde81
 https://kool.ws/vavoo-iptv/play/1126701636cb86334a1cd
 #EXTINF:-1 tvg-name="CINEMAXIMUM KORKU ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM KORKU ʜᴅ
 https://kool.ws/vavoo-iptv/play/3137399142c915c2bd288e
-#EXTINF:-1 tvg-name="CINEMAXIMUM MACERA ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM MACERA ʜᴅ
-https://kool.ws/vavoo-iptv/play/7073117717ee4fbd30dab
 #EXTINF:-1 tvg-name="CINEMAXIMUM ROMANTIK ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM ROMANTIK ʜᴅ
 https://kool.ws/vavoo-iptv/play/1642556261dcd0a492faf9
 #EXTINF:-1 tvg-name="CINEMAXIMUM SU ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM SU ʜᴅ
@@ -724,8 +726,6 @@ https://kool.ws/vavoo-iptv/play/3653679102086601cc4185
 https://kool.ws/vavoo-iptv/play/374397078483b28da15b9b
 #EXTINF:-1 tvg-name="CINEMAXIMUM YERLI 2 ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM YERLI 2 ʜᴅ
 https://kool.ws/vavoo-iptv/play/1187648481ef7303bc0d78
-#EXTINF:-1 tvg-name="CINEMAXIMUM YERLI 3 ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM YERLI 3 ʜᴅ
-https://kool.ws/vavoo-iptv/play/2269432865f8b92d559c90
 #EXTINF:-1 tvg-name="CINEMAXIMUM YERLI 5 ʜᴅ" group-title="🇹🇷 Sinema & Dizi",CINEMAXIMUM YERLI 5 ʜᴅ
 https://kool.ws/vavoo-iptv/play/18780667860103d58f1193
 #EXTINF:-1 tvg-name="DIZI SMART MAX" group-title="🇹🇷 Sinema & Dizi",DIZI SMART MAX
@@ -740,6 +740,8 @@ https://kool.ws/vavoo-iptv/play/1195429280e03f87d3589d
 https://kool.ws/vavoo-iptv/play/37613920139dff0571ebd1
 #EXTINF:-1 tvg-name="FILMBOX AKSIYON" group-title="🇹🇷 Sinema & Dizi",FILMBOX AKSIYON
 https://kool.ws/vavoo-iptv/play/113035273098bcceb3f35a
+#EXTINF:-1 tvg-name="FILMBOX FANTASTIC" group-title="🇹🇷 Sinema & Dizi",FILMBOX FANTASTIC
+https://kool.ws/vavoo-iptv/play/2267707661be2c4fd70fae
 #EXTINF:-1 tvg-name="FILMBOX KADIR INANIR" group-title="🇹🇷 Sinema & Dizi",FILMBOX KADIR INANIR
 https://kool.ws/vavoo-iptv/play/32680855471ee2bf28284f
 #EXTINF:-1 tvg-name="FILMBOX+" group-title="🇹🇷 Sinema & Dizi",FILMBOX+
@@ -766,8 +768,6 @@ https://kool.ws/vavoo-iptv/play/239201347a28a02eb2603
 https://kool.ws/vavoo-iptv/play/411086166261597686dd33
 #EXTINF:-1 tvg-name="FX" tvg-logo="https://logo.huhu.to/logo?c=3821433649.png" group-title="🇹🇷 Sinema & Dizi",FX
 https://kool.ws/vavoo-iptv/play/382143364970784d990878
-#EXTINF:-1 tvg-name="FX" group-title="🇹🇷 Sinema & Dizi",FX
-https://kool.ws/vavoo-iptv/play/28511479911822cfde0005
 #EXTINF:-1 tvg-name="GLOBAL BOX ACTION" group-title="🇹🇷 Sinema & Dizi",GLOBAL BOX ACTION
 https://kool.ws/vavoo-iptv/play/2456232539a0f9283d418b
 #EXTINF:-1 tvg-name="GLOBAL BOX DRAM" group-title="🇹🇷 Sinema & Dizi",GLOBAL BOX DRAM
@@ -794,8 +794,6 @@ https://kool.ws/vavoo-iptv/play/37193975221c1d8ce1ff11
 https://kool.ws/vavoo-iptv/play/313795631139b3f3245bfe
 #EXTINF:-1 tvg-name="REAL BOX ACTION" group-title="🇹🇷 Sinema & Dizi",REAL BOX ACTION
 https://kool.ws/vavoo-iptv/play/2087444701eef4beb29a64
-#EXTINF:-1 tvg-name="SALON 1" group-title="🇹🇷 Sinema & Dizi",SALON 1
-https://kool.ws/vavoo-iptv/play/266658353694ea7a9ecdb9
 #EXTINF:-1 tvg-name="SALON 1" group-title="🇹🇷 Sinema & Dizi",SALON 1
 https://kool.ws/vavoo-iptv/play/2217333005768ebcd45bd0
 #EXTINF:-1 tvg-name="SALON 2" group-title="🇹🇷 Sinema & Dizi",SALON 2
@@ -826,10 +824,14 @@ https://kool.ws/vavoo-iptv/play/16177199419730b495b23d
 https://kool.ws/vavoo-iptv/play/24848056995333a11423de
 #EXTINF:-1 tvg-name="SINEMAX COMEDI" group-title="🇹🇷 Sinema & Dizi",SINEMAX COMEDI
 https://kool.ws/vavoo-iptv/play/846127862b288e0183d23
-#EXTINF:-1 tvg-name="SINEMAX FAMILY" group-title="🇹🇷 Sinema & Dizi",SINEMAX FAMILY
-https://kool.ws/vavoo-iptv/play/14694844750eea4e90973f
+#EXTINF:-1 tvg-name="SINEMAX DRAMA" group-title="🇹🇷 Sinema & Dizi",SINEMAX DRAMA
+https://kool.ws/vavoo-iptv/play/2789249461c1ad5d07b17a
 #EXTINF:-1 tvg-name="SMART BOX ACTION" group-title="🇹🇷 Sinema & Dizi",SMART BOX ACTION
 https://kool.ws/vavoo-iptv/play/3310537792544cdc86ebe5
+#EXTINF:-1 tvg-name="SMART BOX ACTION" group-title="🇹🇷 Sinema & Dizi",SMART BOX ACTION
+https://kool.ws/vavoo-iptv/play/3310537792544cdc86ebe5
+#EXTINF:-1 tvg-name="⚜ ⚜ NETFLIX MOVIES ⚜ ⚜" group-title="🇹🇷 Sinema & Dizi",⚜ ⚜ NETFLIX MOVIES ⚜ ⚜
+https://kool.ws/vavoo-iptv/play/34167439548d49014dff91
 #EXTINF:-1 tvg-name="24 HABER HD+ SD" group-title="🇹🇷 Haber & Ekonomi",24 HABER HD+ SD
 https://kool.ws/vavoo-iptv/play/3828793616b62b9cc5834c
 #EXTINF:-1 tvg-name="24 TV" tvg-logo="https://logo.huhu.to/logo?c=3822901239.png" group-title="🇹🇷 Haber & Ekonomi",24 TV
@@ -868,8 +870,6 @@ https://kool.ws/vavoo-iptv/play/6036516388b222edb706e
 https://kool.ws/vavoo-iptv/play/1738739277a6ed7f08cfb3
 #EXTINF:-1 tvg-name="A HABER" tvg-logo="https://logo.huhu.to/logo?c=1596095882.png" group-title="🇹🇷 Haber & Ekonomi",A HABER
 https://kool.ws/vavoo-iptv/play/159609588253825d67ec56
-#EXTINF:-1 tvg-name="A HABER" group-title="🇹🇷 Haber & Ekonomi",A HABER
-https://kool.ws/vavoo-iptv/play/1174108535f425095f15a6
 #EXTINF:-1 tvg-name="A HABER HD" tvg-logo="https://logo.huhu.to/logo?c=535272601.png" group-title="🇹🇷 Haber & Ekonomi",A HABER HD
 https://kool.ws/vavoo-iptv/play/535272601f07c2fbd1f2b
 #EXTINF:-1 tvg-name="A HABER HEVC" group-title="🇹🇷 Haber & Ekonomi",A HABER HEVC
@@ -924,8 +924,6 @@ https://kool.ws/vavoo-iptv/play/427315396743dfe9212c50
 https://kool.ws/vavoo-iptv/play/344864184580cfb37ab0e3
 #EXTINF:-1 tvg-name="EKOL TV" tvg-logo="https://logo.huhu.to/logo?c=414950309.png" group-title="🇹🇷 Haber & Ekonomi",EKOL TV
 https://kool.ws/vavoo-iptv/play/4149503096e9b1d7aef47
-#EXTINF:-1 tvg-name="EKOL TV SD" group-title="🇹🇷 Haber & Ekonomi",EKOL TV SD
-https://kool.ws/vavoo-iptv/play/3549408298cd9c66d628e9
 #EXTINF:-1 tvg-name="FLASH HABER TV" tvg-logo="https://logo.huhu.to/logo?c=3806979011.png" group-title="🇹🇷 Haber & Ekonomi",FLASH HABER TV
 https://kool.ws/vavoo-iptv/play/3806979011e0d72cfb10fc
 #EXTINF:-1 tvg-name="GLOBAL HABER HD" tvg-logo="https://logo.huhu.to/logo?c=1224377838.png" group-title="🇹🇷 Haber & Ekonomi",GLOBAL HABER HD
@@ -1040,10 +1038,6 @@ https://kool.ws/vavoo-iptv/play/3641991612565b8aee4401
 https://kool.ws/vavoo-iptv/play/32033343438cc3c5fe5041
 #EXTINF:-1 tvg-name="ULUSAL KANAL" group-title="🇹🇷 Haber & Ekonomi",ULUSAL KANAL
 https://kool.ws/vavoo-iptv/play/1910048817671d14cfb4cd
-#EXTINF:-1 tvg-name="ULUSAL KANAL" tvg-logo="https://logo.huhu.to/logo?c=2249801655.png" group-title="🇹🇷 Haber & Ekonomi",ULUSAL KANAL
-https://kool.ws/vavoo-iptv/play/22498016558c1c9b866616
-#EXTINF:-1 tvg-name="ULUSAL KANAL" group-title="🇹🇷 Haber & Ekonomi",ULUSAL KANAL
-https://kool.ws/vavoo-iptv/play/8854534699ab7cd828f14
 #EXTINF:-1 tvg-name="ULUSAL KANAL SD" group-title="🇹🇷 Haber & Ekonomi",ULUSAL KANAL SD
 https://kool.ws/vavoo-iptv/play/1917903629c14eaf063f26
 #EXTINF:-1 tvg-name="ÜLKE TV" tvg-logo="https://logo.huhu.to/logo?c=3053206623.png" group-title="🇹🇷 Haber & Ekonomi",ÜLKE TV
@@ -1088,12 +1082,8 @@ https://kool.ws/vavoo-iptv/play/6957057788f10364acdac
 https://kool.ws/vavoo-iptv/play/20954040600611bde9e160
 #EXTINF:-1 tvg-name="DISCOVERY IDX HD" group-title="🇹🇷 Belgesel & Yaşam",DISCOVERY IDX HD
 https://kool.ws/vavoo-iptv/play/9700986623c97a7651f69
-#EXTINF:-1 tvg-name="DISCOVERY SCIENCE" tvg-logo="https://logo.huhu.to/logo?c=1013220447.png" group-title="🇹🇷 Belgesel & Yaşam",DISCOVERY SCIENCE
-https://kool.ws/vavoo-iptv/play/10132204470a3c3b52576d
 #EXTINF:-1 tvg-name="DISCOVERY SCIENCE" group-title="🇹🇷 Belgesel & Yaşam",DISCOVERY SCIENCE
 https://kool.ws/vavoo-iptv/play/369885232360b4a1528ab4
-#EXTINF:-1 tvg-name="DISCOVERY SCIENCE HD+" group-title="🇹🇷 Belgesel & Yaşam",DISCOVERY SCIENCE HD+
-https://kool.ws/vavoo-iptv/play/2818684271ea7ddc0e09ff
 #EXTINF:-1 tvg-name="DISCOVERY WORLD" tvg-logo="https://logo.huhu.to/logo?c=3624002307.png" group-title="🇹🇷 Belgesel & Yaşam",DISCOVERY WORLD
 https://kool.ws/vavoo-iptv/play/3624002307d3a1f474d7ce
 #EXTINF:-1 tvg-name="DMAX" tvg-logo="https://logo.huhu.to/logo?c=3157210436.png" group-title="🇹🇷 Belgesel & Yaşam",DMAX
@@ -1108,12 +1098,10 @@ https://kool.ws/vavoo-iptv/play/26690245101fd09556fb3d
 https://kool.ws/vavoo-iptv/play/36503860629402933193b7
 #EXTINF:-1 tvg-name="HISTORY CHANNEL" group-title="🇹🇷 Belgesel & Yaşam",HISTORY CHANNEL
 https://kool.ws/vavoo-iptv/play/24153315684694fb309dba
-#EXTINF:-1 tvg-name="INVESTIGATION DISCOVERY" tvg-logo="https://logo.huhu.to/logo?c=1372455233.png" group-title="🇹🇷 Belgesel & Yaşam",INVESTIGATION DISCOVERY
-https://kool.ws/vavoo-iptv/play/1372455233dfff5072538c
+#EXTINF:-1 tvg-name="HISTORY HD" group-title="🇹🇷 Belgesel & Yaşam",HISTORY HD
+https://kool.ws/vavoo-iptv/play/420748756258a17d4693fc
 #EXTINF:-1 tvg-name="LOVE NATURE" tvg-logo="https://logo.huhu.to/logo?c=2593800839.png" group-title="🇹🇷 Belgesel & Yaşam",LOVE NATURE
 https://kool.ws/vavoo-iptv/play/259380083927b83aced3e1
-#EXTINF:-1 tvg-name="LOVE NATURE" group-title="🇹🇷 Belgesel & Yaşam",LOVE NATURE
-https://kool.ws/vavoo-iptv/play/25207935778311650dba38
 #EXTINF:-1 tvg-name="LOVE NATURE HD" tvg-logo="https://logo.huhu.to/logo?c=3309481234.png" group-title="🇹🇷 Belgesel & Yaşam",LOVE NATURE HD
 https://kool.ws/vavoo-iptv/play/3309481234d6bfa8dd5880
 #EXTINF:-1 tvg-name="LOVE NATURE HD+" tvg-logo="https://logo.huhu.to/logo?c=1078222172.png" group-title="🇹🇷 Belgesel & Yaşam",LOVE NATURE HD+
@@ -1244,6 +1232,10 @@ https://kool.ws/vavoo-iptv/play/30925623016e4c1bb5c343
 https://kool.ws/vavoo-iptv/play/503443750d4adaa3772e8
 #EXTINF:-1 tvg-name="SMART COCUK" group-title="🇹🇷 Çocuk",SMART COCUK
 https://kool.ws/vavoo-iptv/play/4277750275dc95e89a7a22
+#EXTINF:-1 tvg-name="SMART COCUK" group-title="🇹🇷 Çocuk",SMART COCUK
+https://kool.ws/vavoo-iptv/play/4277750275dc95e89a7a22
+#EXTINF:-1 tvg-name="SMART COCUK HD" group-title="🇹🇷 Çocuk",SMART COCUK HD
+https://kool.ws/vavoo-iptv/play/81357489557fd83fc1e55
 #EXTINF:-1 tvg-name="SMART COCUK HD" group-title="🇹🇷 Çocuk",SMART COCUK HD
 https://kool.ws/vavoo-iptv/play/81357489557fd83fc1e55
 #EXTINF:-1 tvg-name="TRT COCUK" tvg-logo="https://logo.huhu.to/logo?c=685794830.png" group-title="🇹🇷 Çocuk",TRT COCUK
@@ -1276,8 +1268,6 @@ https://kool.ws/vavoo-iptv/play/970382162286220f5fa39
 https://kool.ws/vavoo-iptv/play/3728553873d44cfc7c12c6
 #EXTINF:-1 tvg-name="ALEM FM RADYOLAND" group-title="🇹🇷 Müzik & Radyo",ALEM FM RADYOLAND
 https://kool.ws/vavoo-iptv/play/19087142537ee96a6ffbf3
-#EXTINF:-1 tvg-name="ALEM RADYO" group-title="🇹🇷 Müzik & Radyo",ALEM RADYO
-https://kool.ws/vavoo-iptv/play/809445873afba8a319cea
 #EXTINF:-1 tvg-name="BABA RADYO ARABESK" group-title="🇹🇷 Müzik & Radyo",BABA RADYO ARABESK
 https://kool.ws/vavoo-iptv/play/40965694547a9def110e6c
 #EXTINF:-1 tvg-name="BEST FM T RK E POP" group-title="🇹🇷 Müzik & Radyo",BEST FM T RK E POP
@@ -1292,16 +1282,22 @@ https://kool.ws/vavoo-iptv/play/712098411f4dd9def5cdc
 https://kool.ws/vavoo-iptv/play/1383473435135cf669b662
 #EXTINF:-1 tvg-name="EFKAR FM CANLI RADYO" group-title="🇹🇷 Müzik & Radyo",EFKAR FM CANLI RADYO
 https://kool.ws/vavoo-iptv/play/2156922182c4160baf6fa4
+#EXTINF:-1 tvg-name="FM TV" tvg-logo="https://logo.huhu.to/logo?c=4253863829.png" group-title="🇹🇷 Müzik & Radyo",FM TV
+https://kool.ws/vavoo-iptv/play/425386382940c3dc27dbf2
 #EXTINF:-1 tvg-name="KRAL FM" group-title="🇹🇷 Müzik & Radyo",KRAL FM
 https://kool.ws/vavoo-iptv/play/358503385607b86bf71c43
 #EXTINF:-1 tvg-name="KRAL FM ARABESK" group-title="🇹🇷 Müzik & Radyo",KRAL FM ARABESK
 https://kool.ws/vavoo-iptv/play/222080778325a1bcf07f54
+#EXTINF:-1 tvg-name="KRAL POP" group-title="🇹🇷 Müzik & Radyo",KRAL POP
+https://kool.ws/vavoo-iptv/play/416983899397e266de7f51
 #EXTINF:-1 tvg-name="KRAL POP HD+" group-title="🇹🇷 Müzik & Radyo",KRAL POP HD+
 https://kool.ws/vavoo-iptv/play/401243274930b2f0a2040b
 #EXTINF:-1 tvg-name="KRAL POP RADYO T RK E POP" group-title="🇹🇷 Müzik & Radyo",KRAL POP RADYO T RK E POP
 https://kool.ws/vavoo-iptv/play/3295096268eab2a5c02580
 #EXTINF:-1 tvg-name="KRAL SAKIR" group-title="🇹🇷 Müzik & Radyo",KRAL SAKIR
 https://kool.ws/vavoo-iptv/play/157887264276aef2d064b9
+#EXTINF:-1 tvg-name="KRAL TV" tvg-logo="https://logo.huhu.to/logo?c=1505032467.png" group-title="🇹🇷 Müzik & Radyo",KRAL TV
+https://kool.ws/vavoo-iptv/play/1505032467d0e227960a29
 #EXTINF:-1 tvg-name="KRAL TV" group-title="🇹🇷 Müzik & Radyo",KRAL TV
 https://kool.ws/vavoo-iptv/play/1131281902d9a86688e843
 #EXTINF:-1 tvg-name="KRAL TV HD" group-title="🇹🇷 Müzik & Radyo",KRAL TV HD
@@ -1352,8 +1348,6 @@ https://kool.ws/vavoo-iptv/play/536559220e5347db638cf
 https://kool.ws/vavoo-iptv/play/460410710474124d4550a
 #EXTINF:-1 tvg-name="SHOW RADYO" group-title="🇹🇷 Müzik & Radyo",SHOW RADYO
 https://kool.ws/vavoo-iptv/play/35098991442bd9c175ff50
-#EXTINF:-1 tvg-name="SHOW RADYO T RK E POP" group-title="🇹🇷 Müzik & Radyo",SHOW RADYO T RK E POP
-https://kool.ws/vavoo-iptv/play/12523068353d88301d1bd5
 #EXTINF:-1 tvg-name="STANBUL FM T RK E POP" group-title="🇹🇷 Müzik & Radyo",STANBUL FM T RK E POP
 https://kool.ws/vavoo-iptv/play/24113000874a63d83f38c1
 #EXTINF:-1 tvg-name="TEMPO" group-title="🇹🇷 Müzik & Radyo",TEMPO
@@ -1474,10 +1468,14 @@ https://kool.ws/vavoo-iptv/play/311547741928e82131a818
 https://kool.ws/vavoo-iptv/play/506213824a8ea2f79b5e0
 #EXTINF:-1 tvg-name="KIBRIS TV" tvg-logo="https://logo.huhu.to/logo?c=631930666.png" group-title="🇹🇷 Yerel Kanallar",KIBRIS TV
 https://kool.ws/vavoo-iptv/play/6319306667939f9fe7402
+#EXTINF:-1 tvg-name="KOCAELI TV" tvg-logo="https://logo.huhu.to/logo?c=3702528985.png" group-title="🇹🇷 Yerel Kanallar",KOCAELI TV
+https://kool.ws/vavoo-iptv/play/3702528985a3c17ff125d1
 #EXTINF:-1 tvg-name="KONYA KON TV" group-title="🇹🇷 Yerel Kanallar",KONYA KON TV
 https://kool.ws/vavoo-iptv/play/37593642738038d993fa1e
 #EXTINF:-1 tvg-name="KONYA OLAY TV" group-title="🇹🇷 Yerel Kanallar",KONYA OLAY TV
 https://kool.ws/vavoo-iptv/play/5783808618f2bafca5dba
+#EXTINF:-1 tvg-name="MALATYA ERTV" group-title="🇹🇷 Yerel Kanallar",MALATYA ERTV
+https://kool.ws/vavoo-iptv/play/40628667609eeef2c85a17
 #EXTINF:-1 tvg-name="MERCAN TV" tvg-logo="https://logo.huhu.to/logo?c=3132704137.png" group-title="🇹🇷 Yerel Kanallar",MERCAN TV
 https://kool.ws/vavoo-iptv/play/3132704137f87bc5cba15d
 #EXTINF:-1 tvg-name="MERCAN TV" group-title="🇹🇷 Yerel Kanallar",MERCAN TV
@@ -1490,6 +1488,10 @@ https://kool.ws/vavoo-iptv/play/1953745495384d5f996a8
 https://kool.ws/vavoo-iptv/play/760981668a4f92b6e73db
 #EXTINF:-1 tvg-name="SEZEN AKSU" group-title="🇹🇷 Yerel Kanallar",SEZEN AKSU
 https://kool.ws/vavoo-iptv/play/256280452446a20320e0a2
+#EXTINF:-1 tvg-name="SIVAS" group-title="🇹🇷 Yerel Kanallar",SIVAS
+https://kool.ws/vavoo-iptv/play/9857690718548a212a15f
+#EXTINF:-1 tvg-name="SIVAS VIZYON 58 TV" group-title="🇹🇷 Yerel Kanallar",SIVAS VIZYON 58 TV
+https://kool.ws/vavoo-iptv/play/716793106eede08a41963
 #EXTINF:-1 tvg-name="TUNCELI DERSIM 62 TV" group-title="🇹🇷 Yerel Kanallar",TUNCELI DERSIM 62 TV
 https://kool.ws/vavoo-iptv/play/9421802182c74dba9e1e6
 #EXTINF:-1 tvg-name="TV 52 ORDU" group-title="🇹🇷 Yerel Kanallar",TV 52 ORDU
@@ -1544,16 +1546,10 @@ https://kool.ws/vavoo-iptv/play/29298467541e1d36e1991
 https://kool.ws/vavoo-iptv/play/4093001640e8d2942477e2
 #EXTINF:-1 tvg-name="AKLILI TV" group-title="🇹🇷 Genel",AKLILI TV
 https://kool.ws/vavoo-iptv/play/3737299250dadf300b85e4
-#EXTINF:-1 tvg-name="ANADOLU DERNEK" group-title="🇹🇷 Genel",ANADOLU DERNEK
-https://kool.ws/vavoo-iptv/play/1468389014c01ae6ad3546
 #EXTINF:-1 tvg-name="ANADOLU DERNEK TV" group-title="🇹🇷 Genel",ANADOLU DERNEK TV
 https://kool.ws/vavoo-iptv/play/4274827801d7c79d4e1a26
-#EXTINF:-1 tvg-name="ANADOLU DERNEK TV" tvg-logo="https://logo.huhu.to/logo?c=3978460736.png" group-title="🇹🇷 Genel",ANADOLU DERNEK TV
-https://kool.ws/vavoo-iptv/play/3978460736eee7cf5d26f1
 #EXTINF:-1 tvg-name="ANADOLU TV" group-title="🇹🇷 Genel",ANADOLU TV
 https://kool.ws/vavoo-iptv/play/1917558455120761543969
-#EXTINF:-1 tvg-name="ANAKKALE BOĞAZ TV" group-title="🇹🇷 Genel",ANAKKALE BOĞAZ TV
-https://kool.ws/vavoo-iptv/play/1943578223ce7cc4b1c284
 #EXTINF:-1 tvg-name="ANAKKALE TON TV" group-title="🇹🇷 Genel",ANAKKALE TON TV
 https://kool.ws/vavoo-iptv/play/4250561695aeafaa1af43b
 #EXTINF:-1 tvg-name="ANIMATION 1 HD" group-title="🇹🇷 Genel",ANIMATION 1 HD
@@ -1564,18 +1560,12 @@ https://kool.ws/vavoo-iptv/play/2103702130b5451883e2a7
 https://kool.ws/vavoo-iptv/play/7548683513f8b3f808009
 #EXTINF:-1 tvg-name="APARA HD" tvg-logo="https://logo.huhu.to/logo?c=931406409.png" group-title="🇹🇷 Genel",APARA HD
 https://kool.ws/vavoo-iptv/play/9314064096e814315889b
-#EXTINF:-1 tvg-name="ARAS TV" tvg-logo="https://logo.huhu.to/logo?c=511738384.png" group-title="🇹🇷 Genel",ARAS TV
-https://kool.ws/vavoo-iptv/play/5117383846e61d78f1f9a
 #EXTINF:-1 tvg-name="ARKADAG" tvg-logo="https://logo.huhu.to/logo?c=3293739828.png" group-title="🇹🇷 Genel",ARKADAG
 https://kool.ws/vavoo-iptv/play/3293739828abfaa3f52b7a
 #EXTINF:-1 tvg-name="ARTI TV" group-title="🇹🇷 Genel",ARTI TV
 https://kool.ws/vavoo-iptv/play/2593700321f6cc24be874
-#EXTINF:-1 tvg-name="ASHABI KEHF" group-title="🇹🇷 Genel",ASHABI KEHF
-https://kool.ws/vavoo-iptv/play/2460324140b5f0b2835b7b
 #EXTINF:-1 tvg-name="AUTOMOTO" group-title="🇹🇷 Genel",AUTOMOTO
 https://kool.ws/vavoo-iptv/play/3033512963c208a7f26dc2
-#EXTINF:-1 tvg-name="AV TV" group-title="🇹🇷 Genel",AV TV
-https://kool.ws/vavoo-iptv/play/154080342742a01f2d589
 #EXTINF:-1 tvg-name="BARBIE ANIMATION 2 HD" group-title="🇹🇷 Genel",BARBIE ANIMATION 2 HD
 https://kool.ws/vavoo-iptv/play/280573123054a8c61dd62
 #EXTINF:-1 tvg-name="BBC EARTH" tvg-logo="https://logo.huhu.to/logo?c=2618455562.png" group-title="🇹🇷 Genel",BBC EARTH
@@ -1588,14 +1578,14 @@ https://kool.ws/vavoo-iptv/play/3542661904b4290d308828
 https://kool.ws/vavoo-iptv/play/1363827223a1c98515d612
 #EXTINF:-1 tvg-name="BEIN 1 SD (360P)" tvg-logo="https://logo.huhu.to/logo?c=3692337241.png" group-title="🇹🇷 Genel",BEIN 1 SD (360P)
 https://kool.ws/vavoo-iptv/play/3692337241ec1b0872b06e
+#EXTINF:-1 tvg-name="BEIN 1 SD (480P)" tvg-logo="https://logo.huhu.to/logo?c=2919229346.png" group-title="🇹🇷 Genel",BEIN 1 SD (480P)
+https://kool.ws/vavoo-iptv/play/2919229346c4e9a95ddb3f
 #EXTINF:-1 tvg-name="BEIN BOX OFFICE 1" tvg-logo="https://logo.huhu.to/logo?c=2930746102.png" group-title="🇹🇷 Genel",BEIN BOX OFFICE 1
 https://kool.ws/vavoo-iptv/play/29307461023dd1f85985b0
 #EXTINF:-1 tvg-name="BEIN BOX OFFICE 1" group-title="🇹🇷 Genel",BEIN BOX OFFICE 1
 https://kool.ws/vavoo-iptv/play/1320363850bcb8f1b5542a
 #EXTINF:-1 tvg-name="BEIN BOX OFFICE 2" tvg-logo="https://logo.huhu.to/logo?c=3910129702.png" group-title="🇹🇷 Genel",BEIN BOX OFFICE 2
 https://kool.ws/vavoo-iptv/play/391012970274e1f1b46029
-#EXTINF:-1 tvg-name="BEIN BOX OFFICE 2" group-title="🇹🇷 Genel",BEIN BOX OFFICE 2
-https://kool.ws/vavoo-iptv/play/152264090d704f6769888
 #EXTINF:-1 tvg-name="BEIN BOX OFFICE 3" tvg-logo="https://logo.huhu.to/logo?c=3564106134.png" group-title="🇹🇷 Genel",BEIN BOX OFFICE 3
 https://kool.ws/vavoo-iptv/play/35641061340ab1a36ee3bd
 #EXTINF:-1 tvg-name="BEIN BOX OFFICE 3" group-title="🇹🇷 Genel",BEIN BOX OFFICE 3
@@ -1632,8 +1622,6 @@ https://kool.ws/vavoo-iptv/play/1020985035552180fe7152
 https://kool.ws/vavoo-iptv/play/2224047651b7df1fd1adc5
 #EXTINF:-1 tvg-name="BIR TV" tvg-logo="https://logo.huhu.to/logo?c=2540770089.png" group-title="🇹🇷 Genel",BIR TV
 https://kool.ws/vavoo-iptv/play/25407700892aa536e1a9ff
-#EXTINF:-1 tvg-name="BONUS MASAL DIYARI" group-title="🇹🇷 Genel",BONUS MASAL DIYARI
-https://kool.ws/vavoo-iptv/play/1753590086d14bf2945f0e
 #EXTINF:-1 tvg-name="BRT 1" tvg-logo="https://logo.huhu.to/logo?c=2793254316.png" group-title="🇹🇷 Genel",BRT 1
 https://kool.ws/vavoo-iptv/play/2793254316da8e310eaaf8
 #EXTINF:-1 tvg-name="BRT 1" group-title="🇹🇷 Genel",BRT 1
@@ -1664,8 +1652,6 @@ https://kool.ws/vavoo-iptv/play/4090316698975ac8a762bd
 https://kool.ws/vavoo-iptv/play/267285118531e87b6ae01d
 #EXTINF:-1 tvg-name="CEM TV" group-title="🇹🇷 Genel",CEM TV
 https://kool.ws/vavoo-iptv/play/145648263137480837677c
-#EXTINF:-1 tvg-name="CENGIZ KURTOGLU" group-title="🇹🇷 Genel",CENGIZ KURTOGLU
-https://kool.ws/vavoo-iptv/play/18715210871230ecf990b4
 #EXTINF:-1 tvg-name="CHASSE ET PECHE" group-title="🇹🇷 Genel",CHASSE ET PECHE
 https://kool.ws/vavoo-iptv/play/1475763901a25da27651f
 #EXTINF:-1 tvg-name="CIFTCI TV" tvg-logo="https://logo.huhu.to/logo?c=3124431103.png" group-title="🇹🇷 Genel",CIFTCI TV
@@ -1680,24 +1666,18 @@ https://kool.ws/vavoo-iptv/play/325208253c7a02c96d40b
 https://kool.ws/vavoo-iptv/play/7719078533e96e9effc6b
 #EXTINF:-1 tvg-name="CINEVERSE AKS YON 6" group-title="🇹🇷 Genel",CINEVERSE AKS YON 6
 https://kool.ws/vavoo-iptv/play/1772231645f268ee08046a
+#EXTINF:-1 tvg-name="CINEVERSE AKS YON 7" group-title="🇹🇷 Genel",CINEVERSE AKS YON 7
+https://kool.ws/vavoo-iptv/play/1422013037f51cf70654c0
 #EXTINF:-1 tvg-name="CINEVERSE B L MKURGU 1" group-title="🇹🇷 Genel",CINEVERSE B L MKURGU 1
 https://kool.ws/vavoo-iptv/play/759608989e52b0b9c3af9
-#EXTINF:-1 tvg-name="CINEVERSE B L MKURGU 2" group-title="🇹🇷 Genel",CINEVERSE B L MKURGU 2
-https://kool.ws/vavoo-iptv/play/179351047725d9e3a68d17
-#EXTINF:-1 tvg-name="CINEVERSE B L MKURGU 3" group-title="🇹🇷 Genel",CINEVERSE B L MKURGU 3
-https://kool.ws/vavoo-iptv/play/1468458493abf51a34c3c0
 #EXTINF:-1 tvg-name="CINEVERSE B L MKURGU 4" group-title="🇹🇷 Genel",CINEVERSE B L MKURGU 4
 https://kool.ws/vavoo-iptv/play/385287626988ff53ce761f
 #EXTINF:-1 tvg-name="CINEVERSE B L MKURGU 5" group-title="🇹🇷 Genel",CINEVERSE B L MKURGU 5
 https://kool.ws/vavoo-iptv/play/3636858973ef3e9d3b2ccc
-#EXTINF:-1 tvg-name="CINEVERSE B L MKURGU 6" group-title="🇹🇷 Genel",CINEVERSE B L MKURGU 6
-https://kool.ws/vavoo-iptv/play/2674289293422f4f84a789
 #EXTINF:-1 tvg-name="CINEVERSE FANTASY 1" group-title="🇹🇷 Genel",CINEVERSE FANTASY 1
 https://kool.ws/vavoo-iptv/play/12155544551940f2130188
 #EXTINF:-1 tvg-name="CINEVERSE FANTASY 2" group-title="🇹🇷 Genel",CINEVERSE FANTASY 2
 https://kool.ws/vavoo-iptv/play/2655255755e08bc298231
-#EXTINF:-1 tvg-name="CINEVERSE FANTASY 3" group-title="🇹🇷 Genel",CINEVERSE FANTASY 3
-https://kool.ws/vavoo-iptv/play/850637047cf8c6dcf58e4
 #EXTINF:-1 tvg-name="CINEVERSE FANTASY 4" group-title="🇹🇷 Genel",CINEVERSE FANTASY 4
 https://kool.ws/vavoo-iptv/play/2157145319e2c2e1d2ea84
 #EXTINF:-1 tvg-name="CINEVERSE FANTASY 5" group-title="🇹🇷 Genel",CINEVERSE FANTASY 5
@@ -1734,10 +1714,14 @@ https://kool.ws/vavoo-iptv/play/3693232844666318d44170
 https://kool.ws/vavoo-iptv/play/184566550091ec1fac85e1
 #EXTINF:-1 tvg-name="CINEVERSE MARVEL 5" group-title="🇹🇷 Genel",CINEVERSE MARVEL 5
 https://kool.ws/vavoo-iptv/play/1398978412a72391e364b6
+#EXTINF:-1 tvg-name="CINEVERSE V ZYON 1" group-title="🇹🇷 Genel",CINEVERSE V ZYON 1
+https://kool.ws/vavoo-iptv/play/2147717986d4dfff323622
 #EXTINF:-1 tvg-name="CINEVERSE V ZYON 2" group-title="🇹🇷 Genel",CINEVERSE V ZYON 2
 https://kool.ws/vavoo-iptv/play/33494081785aaf1fffd38d
 #EXTINF:-1 tvg-name="CINEVERSE V ZYON 3" group-title="🇹🇷 Genel",CINEVERSE V ZYON 3
 https://kool.ws/vavoo-iptv/play/4207132674afb2bad6ad23
+#EXTINF:-1 tvg-name="CINEVERSE V ZYON 4" group-title="🇹🇷 Genel",CINEVERSE V ZYON 4
+https://kool.ws/vavoo-iptv/play/122284341012ab08626c2e
 #EXTINF:-1 tvg-name="CINEVERSE V ZYON 5" group-title="🇹🇷 Genel",CINEVERSE V ZYON 5
 https://kool.ws/vavoo-iptv/play/1971533218d98819b6b508
 #EXTINF:-1 tvg-name="D Ğ N TV (GERMANY)" group-title="🇹🇷 Genel",D Ğ N TV (GERMANY)
@@ -1786,24 +1770,12 @@ https://kool.ws/vavoo-iptv/play/633768195851d6f914620
 https://kool.ws/vavoo-iptv/play/6596944878e4d33423978
 #EXTINF:-1 tvg-name="ENO VIZYON 11" group-title="🇹🇷 Genel",ENO VIZYON 11
 https://kool.ws/vavoo-iptv/play/15451969449f4d1501d4d6
-#EXTINF:-1 tvg-name="ENO VIZYON 12" group-title="🇹🇷 Genel",ENO VIZYON 12
-https://kool.ws/vavoo-iptv/play/4651538568e42f350ebd2
 #EXTINF:-1 tvg-name="ENO VIZYON 14" group-title="🇹🇷 Genel",ENO VIZYON 14
 https://kool.ws/vavoo-iptv/play/24993696962ff7f5610706
 #EXTINF:-1 tvg-name="ENO VIZYON 15" group-title="🇹🇷 Genel",ENO VIZYON 15
 https://kool.ws/vavoo-iptv/play/284540603246df8257572c
-#EXTINF:-1 tvg-name="ENO VIZYON 2" group-title="🇹🇷 Genel",ENO VIZYON 2
-https://kool.ws/vavoo-iptv/play/865520859bc8f99dfe7e6
-#EXTINF:-1 tvg-name="ENO VIZYON 3" group-title="🇹🇷 Genel",ENO VIZYON 3
-https://kool.ws/vavoo-iptv/play/251061611b2926c45182b
 #EXTINF:-1 tvg-name="ENO VIZYON 5" group-title="🇹🇷 Genel",ENO VIZYON 5
 https://kool.ws/vavoo-iptv/play/2176192715addf7772f995
-#EXTINF:-1 tvg-name="ENO VIZYON 7" group-title="🇹🇷 Genel",ENO VIZYON 7
-https://kool.ws/vavoo-iptv/play/4218831787cff46d390bb0
-#EXTINF:-1 tvg-name="ENO VIZYON 8" group-title="🇹🇷 Genel",ENO VIZYON 8
-https://kool.ws/vavoo-iptv/play/2032587898f7a29565e065
-#EXTINF:-1 tvg-name="ENO VIZYON 9" group-title="🇹🇷 Genel",ENO VIZYON 9
-https://kool.ws/vavoo-iptv/play/1145503178453c24f6b22a
 #EXTINF:-1 tvg-name="ENO WESTERN" group-title="🇹🇷 Genel",ENO WESTERN
 https://kool.ws/vavoo-iptv/play/1329952795f51a78bc2ce9
 #EXTINF:-1 tvg-name="ENO WESTERN" group-title="🇹🇷 Genel",ENO WESTERN
@@ -1908,6 +1880,10 @@ https://kool.ws/vavoo-iptv/play/2146960844b985fa67702d
 https://kool.ws/vavoo-iptv/play/4179564147cef11bb1db33
 #EXTINF:-1 tvg-name="KANAL 26" tvg-logo="https://logo.huhu.to/logo?c=3740752511.png" group-title="🇹🇷 Genel",KANAL 26
 https://kool.ws/vavoo-iptv/play/3740752511c05619e34353
+#EXTINF:-1 tvg-name="KANAL 26" group-title="🇹🇷 Genel",KANAL 26
+https://kool.ws/vavoo-iptv/play/87578284c27a5347875c
+#EXTINF:-1 tvg-name="KANAL 3" tvg-logo="https://logo.huhu.to/logo?c=1558612099.png" group-title="🇹🇷 Genel",KANAL 3
+https://kool.ws/vavoo-iptv/play/1558612099f5cdf062ccd3
 #EXTINF:-1 tvg-name="KANAL 3" group-title="🇹🇷 Genel",KANAL 3
 https://kool.ws/vavoo-iptv/play/117856985466bafacf1124
 #EXTINF:-1 tvg-name="KANAL 32" tvg-logo="https://logo.huhu.to/logo?c=3760926490.png" group-title="🇹🇷 Genel",KANAL 32
@@ -1926,12 +1902,6 @@ https://kool.ws/vavoo-iptv/play/2093143206eceaba595c07
 https://kool.ws/vavoo-iptv/play/28027024539d984983ade4
 #EXTINF:-1 tvg-name="KANAL 68" group-title="🇹🇷 Genel",KANAL 68
 https://kool.ws/vavoo-iptv/play/56371887593c852f21e1a
-#EXTINF:-1 tvg-name="KANAL AVRUPA" tvg-logo="https://logo.huhu.to/logo?c=1096791444.png" group-title="🇹🇷 Genel",KANAL AVRUPA
-https://kool.ws/vavoo-iptv/play/1096791444308425496108
-#EXTINF:-1 tvg-name="KANAL AVRUPA" group-title="🇹🇷 Genel",KANAL AVRUPA
-https://kool.ws/vavoo-iptv/play/4085283006575fbfb6b120
-#EXTINF:-1 tvg-name="KANAL B" group-title="🇹🇷 Genel",KANAL B
-https://kool.ws/vavoo-iptv/play/219029632197a4acdec89f
 #EXTINF:-1 tvg-name="KANAL FIRAT" tvg-logo="https://logo.huhu.to/logo?c=744021843.png" group-title="🇹🇷 Genel",KANAL FIRAT
 https://kool.ws/vavoo-iptv/play/7440218437e242db07f3d
 #EXTINF:-1 tvg-name="KANAL HAYAT" tvg-logo="https://logo.huhu.to/logo?c=897076110.png" group-title="🇹🇷 Genel",KANAL HAYAT
@@ -1948,12 +1918,14 @@ https://kool.ws/vavoo-iptv/play/22154054220264091689b
 https://kool.ws/vavoo-iptv/play/4014377632f76bd61156e
 #EXTINF:-1 tvg-name="KARADENIZ BRTV" group-title="🇹🇷 Genel",KARADENIZ BRTV
 https://kool.ws/vavoo-iptv/play/1846780399d742807cb82e
-#EXTINF:-1 tvg-name="KARDELEN TV" group-title="🇹🇷 Genel",KARDELEN TV
-https://kool.ws/vavoo-iptv/play/1198414561ad7fab54a200
+#EXTINF:-1 tvg-name="KARDELEN TV" tvg-logo="https://logo.huhu.to/logo?c=1270110607.png" group-title="🇹🇷 Genel",KARDELEN TV
+https://kool.ws/vavoo-iptv/play/127011060769330a43e05e
 #EXTINF:-1 tvg-name="KAY TV" group-title="🇹🇷 Genel",KAY TV
 https://kool.ws/vavoo-iptv/play/23796466374e2ee05f0779
 #EXTINF:-1 tvg-name="KELOGLAN" group-title="🇹🇷 Genel",KELOGLAN
 https://kool.ws/vavoo-iptv/play/7506985355cc13fb952d5
+#EXTINF:-1 tvg-name="KENT TURK" group-title="🇹🇷 Genel",KENT TURK
+https://kool.ws/vavoo-iptv/play/7046897870b9485f78db8
 #EXTINF:-1 tvg-name="KENT TÜRK" tvg-logo="https://logo.huhu.to/logo?c=3962582829.png" group-title="🇹🇷 Genel",KENT TÜRK
 https://kool.ws/vavoo-iptv/play/3962582829ee477739be5f
 #EXTINF:-1 tvg-name="KON TV" tvg-logo="https://logo.huhu.to/logo?c=862610701.png" group-title="🇹🇷 Genel",KON TV
@@ -2118,8 +2090,6 @@ https://kool.ws/vavoo-iptv/play/28195518828ba1095f9f6d
 https://kool.ws/vavoo-iptv/play/3972923359d03609f9a427
 #EXTINF:-1 tvg-name="PROTURK YEŞILÇAM" group-title="🇹🇷 Genel",PROTURK YEŞILÇAM
 https://kool.ws/vavoo-iptv/play/3433248093cf798ce191af
-#EXTINF:-1 tvg-name="REDBOX ARABESK TV" group-title="🇹🇷 Genel",REDBOX ARABESK TV
-https://kool.ws/vavoo-iptv/play/1149613711d37f7382b6da
 #EXTINF:-1 tvg-name="REDBOX TURKCE POP" group-title="🇹🇷 Genel",REDBOX TURKCE POP
 https://kool.ws/vavoo-iptv/play/2387657693a0888f6e12b2
 #EXTINF:-1 tvg-name="REDBULL TV" tvg-logo="https://logo.huhu.to/logo?c=3839151666.png" group-title="🇹🇷 Genel",REDBULL TV
@@ -2130,8 +2100,6 @@ https://kool.ws/vavoo-iptv/play/41523547590dd3ad7182e1
 https://kool.ws/vavoo-iptv/play/1959665596c53ccefb734a
 #EXTINF:-1 tvg-name="REHBER TV" tvg-logo="https://logo.huhu.to/logo?c=4239242367.png" group-title="🇹🇷 Genel",REHBER TV
 https://kool.ws/vavoo-iptv/play/4239242367fb52ed133368
-#EXTINF:-1 tvg-name="RETRO T RK T RK E KLASIK" group-title="🇹🇷 Genel",RETRO T RK T RK E KLASIK
-https://kool.ws/vavoo-iptv/play/34152992586965d75e9ba0
 #EXTINF:-1 tvg-name="RUMELI TV" tvg-logo="https://logo.huhu.to/logo?c=3997988254.png" group-title="🇹🇷 Genel",RUMELI TV
 https://kool.ws/vavoo-iptv/play/399798825472229f330730
 #EXTINF:-1 tvg-name="RUMELI TV" group-title="🇹🇷 Genel",RUMELI TV
@@ -2184,18 +2152,24 @@ https://kool.ws/vavoo-iptv/play/38334830340b3e0ebfcab
 https://kool.ws/vavoo-iptv/play/17662417455982b1730d90
 #EXTINF:-1 tvg-name="SL NILOYA" tvg-logo="https://logo.huhu.to/logo?c=3491525845.png" group-title="🇹🇷 Genel",SL NILOYA
 https://kool.ws/vavoo-iptv/play/3491525845a8862ff934e0
+#EXTINF:-1 tvg-name="SLOW KARADENIZ" group-title="🇹🇷 Genel",SLOW KARADENIZ
+https://kool.ws/vavoo-iptv/play/1388101311c930084973ec
 #EXTINF:-1 tvg-name="SUN RTV" tvg-logo="https://logo.huhu.to/logo?c=2354543811.png" group-title="🇹🇷 Genel",SUN RTV
 https://kool.ws/vavoo-iptv/play/235454381152b8bdc405cf
 #EXTINF:-1 tvg-name="SUN TV" group-title="🇹🇷 Genel",SUN TV
 https://kool.ws/vavoo-iptv/play/3122863032b740767c3962
+#EXTINF:-1 tvg-name="SURELER VE T RKCE MEALI" group-title="🇹🇷 Genel",SURELER VE T RKCE MEALI
+https://kool.ws/vavoo-iptv/play/3430890461cfc692e06899
 #EXTINF:-1 tvg-name="SÜNGER BOB" tvg-logo="https://logo.huhu.to/logo?c=3868582025.png" group-title="🇹🇷 Genel",SÜNGER BOB
 https://kool.ws/vavoo-iptv/play/386858202535408958c42e
 #EXTINF:-1 tvg-name="T RK E POP" group-title="🇹🇷 Genel",T RK E POP
 https://kool.ws/vavoo-iptv/play/27868531047ce3c7e0c624
-#EXTINF:-1 tvg-name="T.A.Y TV" tvg-logo="https://logo.huhu.to/logo?c=3633765645.png" group-title="🇹🇷 Genel",T.A.Y TV
-https://kool.ws/vavoo-iptv/play/363376564553c0e5fb6262
 #EXTINF:-1 tvg-name="TARIH TV" tvg-logo="https://logo.huhu.to/logo?c=3856957052.png" group-title="🇹🇷 Genel",TARIH TV
 https://kool.ws/vavoo-iptv/play/3856957052050da882aa10
+#EXTINF:-1 tvg-name="TARKAN" group-title="🇹🇷 Genel",TARKAN
+https://kool.ws/vavoo-iptv/play/150823084612c089acb3d
+#EXTINF:-1 tvg-name="TAY" group-title="🇹🇷 Genel",TAY
+https://kool.ws/vavoo-iptv/play/2927324913e16e0c2fd241
 #EXTINF:-1 tvg-name="TAY TV" tvg-logo="https://logo.huhu.to/logo?c=1534287048.png" group-title="🇹🇷 Genel",TAY TV
 https://kool.ws/vavoo-iptv/play/1534287048d3b84ea2e278
 #EXTINF:-1 tvg-name="TBMM TV" tvg-logo="https://logo.huhu.to/logo?c=1770699644.png" group-title="🇹🇷 Genel",TBMM TV
@@ -2296,8 +2270,6 @@ https://kool.ws/vavoo-iptv/play/427247780841181bd4210f
 https://kool.ws/vavoo-iptv/play/1225673773af8c29391e81
 #EXTINF:-1 tvg-name="TV5" group-title="🇹🇷 Genel",TV5
 https://kool.ws/vavoo-iptv/play/935671761c36c5491c3ed
-#EXTINF:-1 tvg-name="TVDEN TV" group-title="🇹🇷 Genel",TVDEN TV
-https://kool.ws/vavoo-iptv/play/3524690612e75743431c37
 #EXTINF:-1 tvg-name="TVO TV" group-title="🇹🇷 Genel",TVO TV
 https://kool.ws/vavoo-iptv/play/2916629658495062daeb5f
 #EXTINF:-1 tvg-name="TYT TURK" group-title="🇹🇷 Genel",TYT TURK
@@ -2314,6 +2286,8 @@ https://kool.ws/vavoo-iptv/play/2730047464284a34ade8a0
 https://kool.ws/vavoo-iptv/play/344251480556f9e5db0f41
 #EXTINF:-1 tvg-name="VIZYON 58" group-title="🇹🇷 Genel",VIZYON 58
 https://kool.ws/vavoo-iptv/play/32753266152c4857a77a87
+#EXTINF:-1 tvg-name="VIZYON 58" tvg-logo="https://logo.huhu.to/logo?c=1264201556.png" group-title="🇹🇷 Genel",VIZYON 58
+https://kool.ws/vavoo-iptv/play/1264201556943a2d9ea9aa
 #EXTINF:-1 tvg-name="VIZYON 58" group-title="🇹🇷 Genel",VIZYON 58
 https://kool.ws/vavoo-iptv/play/1283602496384076ba9dda
 #EXTINF:-1 tvg-name="VUSLAT TV" tvg-logo="https://logo.huhu.to/logo?c=949033122.png" group-title="🇹🇷 Genel",VUSLAT TV
@@ -2346,7 +2320,3 @@ https://kool.ws/vavoo-iptv/play/1377055653aae1eccd061c
 https://kool.ws/vavoo-iptv/play/10711660543c82502a97f7
 #EXTINF:-1 tvg-name="YOL TV SD" group-title="🇹🇷 Genel",YOL TV SD
 https://kool.ws/vavoo-iptv/play/607077155292bdb1bc79a
-#EXTINF:-1 tvg-name="YUNUS EMRE" group-title="🇹🇷 Genel",YUNUS EMRE
-https://kool.ws/vavoo-iptv/play/32452978184d58e060917f
-#EXTINF:-1 tvg-name="ZERRIN OZER" group-title="🇹🇷 Genel",ZERRIN OZER
-https://kool.ws/vavoo-iptv/play/2655157451b1786586fd0c
